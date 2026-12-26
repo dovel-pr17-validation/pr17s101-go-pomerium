@@ -11,10 +11,10 @@
     "install:browsers": "playwright install chromium"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5",
-    "testcontainers": "^12.2.1",
-    "typescript": "^7.0.2"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "testcontainers": "^12.2.3",
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=22.0.0"
